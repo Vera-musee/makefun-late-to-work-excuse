@@ -6,6 +6,10 @@
 
 My cat sat on my keys and then judged me for it, so neither of us could back down first.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## Trying it
 
-88 characters · sha256 `cfde441664bdb78c5fba661b004e64a7e969ccc491c2efa964e9799ac7dbe105`
+Set `OUTPUT_DIR` to somewhere writable and execute
+`python3 main.py`. You get the excuse on stdout plus a copy in
+`entry.txt` inside that directory. Without `OUTPUT_DIR`, the
+script falls back to `MAKEFUN_OUTPUT_DIR`, then `/output`.
+Nothing outside the standard library, same result each time.
